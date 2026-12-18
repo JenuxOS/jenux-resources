@@ -823,6 +823,7 @@ unset neededgroups
 fi
 cat 00header base|tr \\n \  >pkg.base
 for f in "basegui" "gnome" "kodi" "plasma" "retroarch" "mate" "sonicde";do
+sed -i "s|xf86-video-dummy-with-vt|xf86-video-dummy|g" $f
 cat 00header base $f|tr \\n \  >pkg.$f
 rm $f
 done

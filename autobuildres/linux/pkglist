@@ -303,6 +303,7 @@ shim-signed
 smartmontools
 sof-firmware
 sof-tools
+sona-keyring
 sonicde-keyring 
 sox
 speakup-utils
@@ -372,6 +373,9 @@ lib32-pipewire
 lib32-pipewire-jack
 lib32-pipewire-v4l2
 mate-notification-daemon 
+linda
+linda-keyd
+linda-python
 mate-polkit
 mate-screensaver
 orca
@@ -439,6 +443,9 @@ lib32-pipewire-v4l2
 lib32-vkd3d
 libnotify
 libreoffice-fresh
+linda
+linda-keyd
+linda-python
 network-manager-applet
 nvidia-open-dkms
 nvidia-prime
@@ -587,6 +594,9 @@ lib32-vkd3d
 libnotify
 libreoffice-fresh
 network-manager-applet
+linda
+linda-keyd
+linda-python
 nvidia-open-dkms
 nvidia-prime
 nvidia-settings
@@ -669,6 +679,9 @@ lib32-pipewire-v4l2
 lib32-vkd3d
 libnotify
 libreoffice-fresh
+linda
+linda-keyd
+linda-python
 network-manager-applet
 nvidia-open-dkms
 nvidia-prime
@@ -763,6 +776,9 @@ libqaccessibilityclient-qt6
 libnotify
 libreoffice-fresh
 network-manager-applet
+linda
+linda-keyd
+linda-python
 nvidia-open-dkms
 nvidia-prime
 nvidia-settings
